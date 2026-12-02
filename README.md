@@ -42,6 +42,11 @@ publiques ou des reconstitutions anonymisées.
 |---|---|
 | [Assistant RAG documentaire](https://github.com/NonodeIAKAB/rag-corporate-assistant) | Assistant qui répond aux questions à partir de documents d'entreprise : découpage des documents, recherche hybride (BM25 + FAISS), reranking, Groq, interface Streamlit. |
 
+### Automatisation & IA générative
+
+| Projet | En bref |
+|---|---|
+| [Finances Perso — OCR de tickets & dashboard](https://github.com/NonodeIAKAB/finances-perso-gas) | Photo d'un ticket → dépense lue par un LLM vision (JSON validé, repli OCR), classée et suivie dans un dashboard budget/réalisé. Google Apps Script, Sheets, Groq, Chart.js — 0 € d'exploitation. |
 ---
 
 ## Compétences
