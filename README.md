@@ -40,13 +40,15 @@ publiques ou des reconstitutions anonymisées.
 
 | Projet | En bref |
 |---|---|
-| [Assistant RAG documentaire](https://github.com/NonodeIAKAB/rag-corporate-assistant) | Assistant qui répond aux questions à partir de documents d'entreprise : découpage des documents, recherche hybride (BM25 + FAISS), reranking, Groq, interface Streamlit. |
+| [Assistant RAG documentaire](https://github.com/NonodeIAKAB/rag-corporate-assistant) | Assistant qui répond sur un rapport annuel de 540 pages en citant ses sources : recherche hybride (BM25 + FAISS), reranking, Groq, interface Streamlit. Évaluation manuelle sur 42 questions : 0 hallucination. |
+| [RAG agentique : Router et Retriever](https://github.com/NonodeIAKAB/agentic-rag-router-retriever) | Deux agents CrewAI : un Router choisit entre un article de référence, le web et une réponse directe, un Retriever répond avec le seul outil autorisé. Chaque étape est évaluée : routage 30/30, recherche PDF de 3/10 à 8/10 après correction d'un défaut de découpage. |
 
 ### Automatisation & IA générative
 
 | Projet | En bref |
 |---|---|
 | [Finances Perso — OCR de tickets & dashboard](https://github.com/NonodeIAKAB/finances-perso-gas) | Photo d'un ticket → dépense lue par un LLM vision (JSON validé, repli OCR), classée et suivie dans un dashboard budget/réalisé. Google Apps Script, Sheets, Groq, Chart.js — 0 € d'exploitation. |
+
 ---
 
 ## Compétences
