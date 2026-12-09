@@ -24,11 +24,18 @@ Chaque projet est un dépôt complet : code, documentation des choix et résulta
 Les données des missions clients étant confidentielles, les projets portent sur des données
 publiques ou des reconstitutions anonymisées.
 
+### Power BI · DAX
+
+| Projet | En bref |
+|---|---|
+| [Marché immobilier des Yvelines : où acheter ?](https://github.com/NonodeIAKAB/immobilier-yvelines-powerbi) | Dashboard cadré sur 4 décisions d'acquéreur : budget → communes accessibles · neuf ou ancien · tendance du marché · fiche commune. À commune égale, le neuf coûte + 29 % frais inclus, contre + 24 % en lecture brute. Fiabilité affichée à côté de chaque chiffre, conclusions rédigées en DAX. |
+
 ### SQL
 
 | Projet | En bref |
 |---|---|
-| [Immobilier dans les Yvelines](https://github.com/NonodeIAKAB/immobilier-yvelines-sql) | 117 635 ventes immobilières (DVF, 2021-2025) analysées en SQL : qui a tenu sa valeur après la hausse des taux ? 13 décisions de nettoyage documentées et prouvées par des requêtes, fonctions de fenêtre, médianes et tests de fiabilité. |
+| [Immobilier dans les Yvelines](https://github.com/NonodeIAKAB/immobilier-yvelines-sql) | 117 635 ventes immobilières (DVF, 2021-2025) analysées en SQL : qui a tenu sa valeur après la hausse des taux ? 13 décisions de nettoyage documentées et prouvées par des requêtes, fonctions de fenêtre, médianes et tests de fiabilité.
+→ suite : [dashboard Power BI](https://github.com/NonodeIAKAB/immobilier-yvelines-powerbi).|
 
 ### Excel · Power Query · Power Pivot
 
