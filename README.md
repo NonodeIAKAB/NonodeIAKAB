@@ -1,12 +1,12 @@
 # Arnaud Kamguia · Data Analyst
 
-Power BI · SQL · Python · Montesson (Yvelines) · disponible immédiatement pour un CDI
+**Power BI · SQL · Python** · Montesson (Yvelines) · **disponible immédiatement pour un CDI**
 
 14 ans de conseil pour de grands comptes industriels (aéronautique, chimie), entre industrialisation et analyse de données. Je fiabilise les données, je détecte les anomalies et j'automatise les reportings qui aident les équipes métiers à décider.
 
-15 jours → 2 jours pour un calcul trimestriel de rentabilité, automatisé sous Power Query
-−40 % de temps de production des indicateurs quotidiens grâce à des tableaux de bord Power BI
-40 collaborateurs formés au pilotage par la donnée
+- **15 jours → 2 jours** pour un calcul trimestriel de rentabilité, automatisé sous Power Query
+- **−40 %** de temps de production des indicateurs quotidiens grâce à des tableaux de bord Power BI
+- **40 collaborateurs** formés au pilotage par la donnée
 
 *Data Analyst based near Paris, France, with 14 years of consulting experience in aerospace and chemicals, combining industrialisation and data analysis: data quality, anomaly detection, reporting automation, Power BI, SQL and Python. Available for a permanent role.*
 
