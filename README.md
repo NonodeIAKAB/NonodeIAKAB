@@ -1,20 +1,14 @@
 # Arnaud Kamguia · Data Analyst
 
-Power BI · SQL · Python · Montesson (Yvelines) · **disponible immédiatement**, en poste
-ou en mission freelance via **IAKAB**, la société que je dirige
+Power BI · SQL · Python · Montesson (Yvelines) · disponible immédiatement pour un CDI
 
-Près de 14 ans de conseil en données pour de grands comptes industriels (aéronautique, chimie).
-Je fiabilise les données, je détecte les anomalies et j'automatise les reportings qui aident
-les équipes métiers à décider.
+14 ans de conseil pour de grands comptes industriels (aéronautique, chimie), entre industrialisation et analyse de données. Je fiabilise les données, je détecte les anomalies et j'automatise les reportings qui aident les équipes métiers à décider.
 
-- **50 K€** d'écarts de prix récupérés en automatisant l'analyse des données de facturation
-- **15 jours → 8 heures** pour un reporting de suivi de service (SLA) automatisé sous Power Query
-- **− 40 %** de temps de production des indicateurs quotidiens grâce à des tableaux de bord Power BI
-- **40 collaborateurs** formés au pilotage par la donnée
+15 jours → 2 jours pour un calcul trimestriel de rentabilité, automatisé sous Power Query
+−40 % de temps de production des indicateurs quotidiens grâce à des tableaux de bord Power BI
+40 collaborateurs formés au pilotage par la donnée
 
-*Data Analyst based near Paris, France, with 14 years of consulting experience in aerospace and
-chemicals: data quality, anomaly detection, reporting automation, Power BI, SQL and Python.
-Available for permanent roles or freelance missions through my company, IAKAB.*
+*Data Analyst based near Paris, France, with 14 years of consulting experience in aerospace and chemicals, combining industrialisation and data analysis: data quality, anomaly detection, reporting automation, Power BI, SQL and Python. Available for a permanent role.*
 
 ---
 
@@ -71,10 +65,6 @@ publiques ou des reconstitutions anonymisées.
 ---
 
 ## Parcours
-
-**IAKAB**, président · depuis 2026
-Société créée pour exercer en freelance : analyse et ingénierie de la donnée, automatisation
-de processus, solutions d'intelligence artificielle et formation.
 
 **Akkodis**, consultant data pour de grands comptes · 2012 – 2026
 - **Chef de projet fonctionnel et Business Analyst**, outil d'aide commerciale basé sur l'IA (2025 – 2026) :
